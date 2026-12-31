@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/tusherimran/museduo/releases/download/v1.3/MuseDuo-v1.3.apk",
-  "notes": "Chat Duo আইকন, সেটিংসে সাইড বারের কালার আর অপাসিটি, অ্যাপ খুললেই অটো আপডেট চেক।"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/tusherimran/museduo/releases/download/v1.4/MuseDuo-v1.4.apk",
+  "notes": "অপাসিটি এখন শুধু ছোট বাটনটার, পুরো সাইড বার শক্ত থাকবে। নিচে শুধু তিনটা আইকন, লেখা নেই।"
 }
