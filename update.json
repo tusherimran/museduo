@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/tusherimran/museduo/releases/download/v1.4/MuseDuo-v1.4.apk",
-  "notes": "অপাসিটি এখন শুধু ছোট বাটনটার, পুরো সাইড বার শক্ত থাকবে। নিচে শুধু তিনটা আইকন, লেখা নেই।"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/tusherimran/museduo/releases/download/v1.5/MuseDuo-v1.5.apk",
+  "notes": "নিচের তিনটা আইকন উপর-নিচ করে বড় বড়। ছোট ট্যাবটা যেখানে রাখবেন, সেখানেই থাকবে।"
 }
